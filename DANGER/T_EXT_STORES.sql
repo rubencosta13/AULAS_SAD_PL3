@@ -1,0 +1,15 @@
+create table T_EXT_STORES
+(
+    NAME         VARCHAR2(100),
+    REFER        CHAR(6),
+    BUILDING     VARCHAR2(100),
+    ADDRESS      VARCHAR2(250),
+    ZIP_CODE     CHAR(8),
+    CITY         VARCHAR2(100),
+    DISTRICT     VARCHAR2(100),
+    PHONE_NRS    VARCHAR2(50),
+    FAX_NR       VARCHAR2(50),
+    CLOSURE_DATE DATE
+)
+/
+

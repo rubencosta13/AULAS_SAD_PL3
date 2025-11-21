@@ -1,0 +1,17 @@
+create table T_DIM_PRODUCT
+(
+    PRODUCT_KEY           NUMBER(12) not null
+        constraint PK_TDIMPRODUCT_PRODUCTKEY
+            primary key,
+    PRODUCT_NATURAL_KEY   NUMBER(10),
+    PRODUCT_NAME          VARCHAR2(30 char),
+    PRODUCT_BRAND         VARCHAR2(30 char),
+    PRODUCT_CATEGORY      VARCHAR2(20 char),
+    PRODUCT_SIZE_PACKAGE  VARCHAR2(20 char),
+    PRODUCT_TYPE_PACKAGE  VARCHAR2(30 char),
+    PRODUCT_DIET_TYPE     VARCHAR2(15 char),
+    PRODUCT_LIQUID_WEIGHT NUMBER(8, 2),
+    IS_EXPIRED_VERSION    VARCHAR2(3 char)
+)
+/
+

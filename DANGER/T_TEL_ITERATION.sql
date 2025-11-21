@@ -1,0 +1,11 @@
+create table T_TEL_ITERATION
+(
+    ITERATION_KEY           NUMBER(10) not null
+        constraint PK_TELITERATION_ITERATIONKEY
+            primary key,
+    ITERATION_START_DATE    TIMESTAMP(6),
+    ITERATION_END_DATE      TIMESTAMP(6),
+    ITERATION_DURATION_REAL NUMBER(10, 6)
+)
+/
+

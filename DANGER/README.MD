@@ -1,0 +1,2 @@
+### Careful running these SQL files, these were exported from my DATABASE.
+I ask you all to exercise caution when running these scripts. As they may have any mistakes and once again, i'm not responsible for any misuse of these files

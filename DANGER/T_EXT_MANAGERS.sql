@@ -1,0 +1,8 @@
+create table T_EXT_MANAGERS
+(
+    STORE_REFERENCE CHAR(6),
+    DIRECTOR_NAME   VARCHAR2(100),
+    ENTRY_DATE      DATE
+)
+/
+

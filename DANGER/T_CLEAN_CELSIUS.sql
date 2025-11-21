@@ -1,0 +1,7 @@
+create table T_CLEAN_CELSIUS
+(
+    FORECAST_DATE      VARCHAR2(10 char),
+    TEMPERATURE_STATUS VARCHAR2(20 char)
+)
+/
+
