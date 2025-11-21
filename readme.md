@@ -112,17 +112,15 @@ BEGIN
     pck_extract.extract_data(FALSE);      -- FALSE = subsequent extraction
     pck_transform.transform_data(FALSE);  -- FALSE = subsequent extraction
 END;
+```
 
-
-* Review logs on table `T_LOG_ETL` after execution.
+- Review logs on table `T_LOG_ETL` after execution.
 
 ---
 
 ## 🤝 Contributing
 
-* Fork the repository.
-* Create a feature/bugfix branch.
-* Make changes and commit with clear messages.
-* Open a Pull Request with a description of your modifications.
-
-```
+- Fork the repository.
+- Create a feature/bugfix branch.
+- Make changes and commit with clear messages.
+- Open a Pull Request with a description of your modifications.
